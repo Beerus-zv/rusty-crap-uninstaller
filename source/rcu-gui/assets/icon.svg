@@ -1,18 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <!-- RCU port application icon master: dark squircle, chunky 8-tooth orange gear, central trash bin.
+  <!-- RCU port application icon master: transparent background, chunky 8-tooth orange gear, central trash bin.
        Gear (ring + teeth) is one continuous path; handle + lid are one continuous path.
        Centre (512,512); tooth step 45 deg from -90 deg. -->
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#263139"/>
-      <stop offset="50%" stop-color="#1A2228"/>
-      <stop offset="100%" stop-color="#11161B"/>
-    </linearGradient>
-    <linearGradient id="rimGlow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#56616B"/>
-      <stop offset="45%" stop-color="#2E373F"/>
-      <stop offset="100%" stop-color="#171C21"/>
-    </linearGradient>
     <linearGradient id="orangeGrad" x1="15%" y1="8%" x2="85%" y2="92%">
       <stop offset="0%" stop-color="#FFA51A"/>
       <stop offset="35%" stop-color="#FF9001"/>
@@ -25,21 +15,13 @@
       <stop offset="65%" stop-color="#FFB43C"/>
       <stop offset="100%" stop-color="#B03A00"/>
     </linearGradient>
-    <filter id="iconDepth" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#000000" flood-opacity="0.55"/>
-    </filter>
   </defs>
 
-  <!-- Container: full-bleed squircle with lit rim -->
-  <rect x="3" y="3" width="1018" height="1018" rx="205" ry="205" fill="url(#bgGrad)" stroke="url(#rimGlow)" stroke-width="6"/>
-
-  <!-- Glyph: gear ring + 8 teeth, handle + lid, bin body, all under one depth filter -->
-  <g filter="url(#iconDepth)">
-    <g fill="url(#orangeGrad)">
+  <!-- Glyph: gear ring + 8 teeth, handle + lid, bin body on a transparent canvas -->
+  <g fill="url(#orangeGrad)">
       <path fill-rule="evenodd" d="M 442.33 175.13 L 457.15 112.65 Q 458.61 106.5 464.94 106.5 L 559.06 106.5 Q 565.39 106.5 566.85 112.65 L 581.67 175.13 A 344 344 0 0 1 700.94 224.53 L 755.6 190.84 Q 760.98 187.52 765.46 191.99 L 832.01 258.54 Q 836.48 263.02 833.16 268.4 L 799.47 323.06 A 344 344 0 0 1 848.87 442.33 L 911.35 457.15 Q 917.5 458.61 917.5 464.94 L 917.5 559.06 Q 917.5 565.39 911.35 566.85 L 848.87 581.67 A 344 344 0 0 1 799.47 700.94 L 833.16 755.6 Q 836.48 760.98 832.01 765.46 L 765.46 832.01 Q 760.98 836.48 755.6 833.16 L 700.94 799.47 A 344 344 0 0 1 581.67 848.87 L 566.85 911.35 Q 565.39 917.5 559.06 917.5 L 464.94 917.5 Q 458.61 917.5 457.15 911.35 L 442.33 848.87 A 344 344 0 0 1 323.06 799.47 L 268.4 833.16 Q 263.02 836.48 258.54 832.01 L 191.99 765.46 Q 187.52 760.98 190.84 755.6 L 224.53 700.94 A 344 344 0 0 1 175.13 581.67 L 112.65 566.85 Q 106.5 565.39 106.5 559.06 L 106.5 464.94 Q 106.5 458.61 112.65 457.15 L 175.13 442.33 A 344 344 0 0 1 224.53 323.06 L 190.84 268.4 Q 187.52 263.02 191.99 258.54 L 258.54 191.99 Q 263.02 187.52 268.4 190.84 L 323.06 224.53 A 344 344 0 0 1 442.33 175.13 Z M 512 231 A 281 281 0 1 0 512 793 A 281 281 0 1 0 512 231 Z"/>
       <path fill-rule="nonzero" d="M 475.5 314 H 548.5 A 36 36 0 0 1 584.5 350 V 380 H 439.5 V 350 A 36 36 0 0 1 475.5 314 Z M 464.5 352 V 380 H 559.5 V 352 A 13 13 0 0 0 546.5 339 H 477.5 A 13 13 0 0 0 464.5 352 Z M 369.5 365 H 654.5 A 18 18 0 0 1 672.5 383 V 397 A 18 18 0 0 1 654.5 415 H 369.5 A 18 18 0 0 1 351.5 397 V 383 A 18 18 0 0 1 369.5 365 Z"/>
       <path fill-rule="evenodd" d="M 379.16 451.04 Q 378 440 389.1 440 L 634.9 440 Q 646 440 644.84 451.04 L 621.57 672.96 Q 618 707 583.78 707 L 440.22 707 Q 406 707 402.43 672.96 Z M 428.05 495.11 L 442.05 646.11 A 12 12 0 0 0 465.95 643.89 L 451.95 492.89 A 12 12 0 0 0 428.05 495.11 Z M 500 494 L 500 645 A 12 12 0 0 0 524 645 L 524 494 A 12 12 0 0 0 500 494 Z M 572.05 492.89 L 558.05 643.89 A 12 12 0 0 0 581.95 646.11 L 595.95 495.11 A 12 12 0 0 0 572.05 492.89 Z"/>
-    </g>
   </g>
 
   <!-- Subtle specular rim light on the continuous contours -->

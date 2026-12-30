@@ -6,6 +6,17 @@ Rusty Crap Uninstaller (RCU) name. Editor: Andrés_z.
 Original project: [Bulk Crap Uninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller)
 by Marcin Szeniak and contributors, Apache License 2.0.
 
+## Repository layout
+
+```
+source/      Rust workspace: crates, console front-end (app/) and GUI (rcu-gui/)
+doc/         Port map, decisions, rules, glossary and research notes
+installer/   Inno Setup 6 script and wizard/icon assets
+LICENSE      Apache License 2.0
+NOTICE       Attribution and project notice
+README.md
+```
+
 ## Crates
 
 | Crate | Role |
@@ -15,7 +26,7 @@ by Marcin Szeniak and contributors, Apache License 2.0.
 | `engine` | Scanning factory, info adders, uninstaller task/manager, junk scanners, startup engine |
 | `rcu-functions` | Application list settings/colors/grouping/filtering, properties, ratings, import/export, online search, update grabber |
 | `*-helper` crates, `automatizer`, `universal-uninstaller` | Helper executables (`RcuOculusHelper.exe`, `RcuScriptHelper.exe`, `RcuSteamHelper.exe`, `RcuStoreAppHelper.exe`, `RcuWinUpdateHelper.exe`, `RcuUninstallerAutomatizer.exe`, `RcuUniversalUninstaller.exe`) |
-| `rcu-console` (`app/`) | Console front-end (`rcu-console.exe`) |
+| `rcu-console` (`source/app/`) | Console front-end (`rcu-console.exe`) |
 | `rcu-gui` | Native GUI built with `egui`/`eframe` (`rcu-gui.exe`) |
 | `nbug` | Minimal crash reporter |
 
@@ -23,18 +34,19 @@ by Marcin Szeniak and contributors, Apache License 2.0.
 
 ```powershell
 $env:Path = "$env:USERPROFILE\.cargo\bin;$env:Path"
+cd source
 
 # Whole workspace (tests)
 cargo test --workspace --offline
 
 # GUI (release)
 cargo build -p rcu-gui --offline --release
-# -> target/release/rcu-gui.exe
+# -> source/target/release/rcu-gui.exe
 
 # Console + helpers (separate workspace)
 cd app
 cargo build --offline --release
-# -> app/target/release/rcu-console.exe
+# -> source/app/target/release/rcu-console.exe
 ```
 
 Requires a recent Rust toolchain (edition 2024). The workspace builds on Windows and links
@@ -42,8 +54,8 @@ Win32 APIs through the `windows` and `winreg` crates.
 
 ## Run
 
-- GUI: `target\release\rcu-gui.exe` (single instance, elevation relaunch from the Tools menu).
-- Console: `app\target\release\rcu-console.exe` with the same arguments as `BCU-console`.
+- GUI: `source\target\release\rcu-gui.exe` (single instance, elevation relaunch from the Tools menu).
+- Console: `source\app\target\release\rcu-console.exe` with the same arguments as `BCU-console`.
 - Helpers next to the console exe use their `Rcu*` names:
   `RcuOculusHelper.exe`, `RcuScriptHelper.exe`, `RcuSteamHelper.exe`, `RcuStoreAppHelper.exe`,
   `RcuUninstallerAutomatizer.exe`, `RcuUniversalUninstaller.exe`, `RcuWinUpdateHelper.exe`.
@@ -51,6 +63,15 @@ Win32 APIs through the `windows` and `winreg` crates.
 Settings are stored as `RCU.settings` next to the executable. On first run an existing
 `BCUninstaller.settings` is copied to `RCU.settings`; `%APPDATA%\BCUninstaller` is copied to
 `%APPDATA%\RustyCrapUninstaller` when the new data directory is missing or empty.
+
+## Portable bundle and installer
+
+1. Populate `dist\RCU-portable-6.3.0\` with `rcu-gui.exe`, `rcu-console.exe`, the seven
+   `Rcu*.exe` helpers, `Licence.txt`, `PrivacyPolicy.txt` and `README.md`.
+2. Optionally zip that folder as `dist\RCU-portable-6.3.0.zip`.
+3. Compile the installer from `installer\` with Inno Setup 6:
+   `iscc.exe RcuSetup.iss` → `dist\RCU_6.3.0_setup.exe`.
+   Default install folder: `{commonpf}\Rusty Crap Uninstaller`.
 
 ## Credits
 
@@ -60,15 +81,16 @@ Settings are stored as `RCU.settings` next to the executable. On first run an ex
 
 ## Layout notes
 
-- `LICENSE` — Apache License 2.0 (inherited from the original project).
-- `MAP.md` — wave-by-wave port map and state per unit.
-- `DECISIONS.md` — ADR-001..013 (scope, egui, byte-level equivalence, offline constraints,
+- `doc/MAP.md` — wave-by-wave port map and state per unit.
+- `doc/DECISIONS.md` — ADR-001..013 (scope, egui, byte-level equivalence, offline constraints,
   Win32 integration, runtime localization and row hit-testing, post-uninstall leftovers and
   external commands, release elevation manifest, RCU rename).
-- `RULES.md` — porting rules and C# semantics conventions.
-- `research/` — egui/eframe 0.38.1 API notes and settings list.
-- `rcu-gui/assets/` — application icon master (`icon.svg`), rendered PNG sizes, `.ico`
+- `doc/RULES.md` — porting rules and C# semantics conventions.
+- `doc/GLOSSARY.md` — port terminology.
+- `doc/research/` — egui/eframe 0.38.1 API notes and settings list.
+- `source/rcu-gui/assets/` — application icon master (`icon.svg`), rendered PNG sizes, `.ico`
   resources and the embedded 256×256 RGBA used by the egui viewport.
+- `installer/assets/` — installer wizard bitmaps and application `.ico`.
 
 ## Verification status
 

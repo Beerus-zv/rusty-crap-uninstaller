@@ -1,5 +1,5 @@
-/target/
-/app/target/
 /dist/
+/source/target/
+/source/app/target/
 *.log
 *.pdb

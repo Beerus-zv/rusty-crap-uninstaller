@@ -2508,7 +2508,7 @@ impl eframe::App for BcuApp {
         crate::ui::main_window::show(self, ui);
     }
 
-    fn on_exit(&mut self) {
+    fn on_exit(&mut self, _gl: Option<&eframe::glow::Context>) {
         self.cleanup_on_exit();
     }
 }

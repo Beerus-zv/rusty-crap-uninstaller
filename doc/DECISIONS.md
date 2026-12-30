@@ -163,3 +163,13 @@ Decision:
 Consequences: The old BCUninstaller-Rust install is replaced by a clean side-by-side RCU install;
 existing settings migrate automatically; recorded pp-cases/ stay byte-exact to the original
 BCU-console oracle and are not modified.
+
+## ADR-014: Use the glow (OpenGL) renderer instead of wgpu
+Status: accepted (2026-12-30)
+Context: The default eframe 0.38 feature set pulls egui-wgpu/wgpu 30, which on Windows/DX12
+keeps ~472 MB private bytes committed (~271 MB working set) at idle, independent of the scan.
+Decision: Build eframe with default-features = false and the glow feature set (accesskit,
+clipboard, default_fonts, glow, links, system_fonts); adapt App::on_exit to the glow signature.
+Consequences: Idle private bytes drop to ~84 MB and working set to ~143 MB (-82 % / -47 %),
+scan time 5.17 s -> 4.04 s and handles 845 -> 422 on the same 323-app inventory; the release
+binary shrinks from 23.5 MB to 16.4 MB. Rendering verified visually; workspace tests stay green.

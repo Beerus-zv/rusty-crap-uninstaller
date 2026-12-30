@@ -1,0 +1,21 @@
+﻿[package]
+name = "rcu-oculus-helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of OculusHelper"
+
+[[bin]]
+name = "RcuOculusHelper"
+path = "src/main.rs"
+
+[dependencies]
+helper-tools = { path = "../helper-tools" }
+kloc-tools = { path = "../kloc-tools" }
+serde_json.workspace = true
+winreg.workspace = true
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Services",
+    "Win32_System_Threading",
+] }

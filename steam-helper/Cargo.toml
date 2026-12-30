@@ -1,0 +1,17 @@
+﻿[package]
+name = "rcu-steam-helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of SteamHelper"
+
+[[bin]]
+name = "RcuSteamHelper"
+path = "src/main.rs"
+
+[dependencies]
+helper-tools = { path = "../helper-tools" }
+kloc-tools = { path = "../kloc-tools" }
+regex.workspace = true
+winreg.workspace = true
+windows = { workspace = true, features = ["Win32_System_Console"] }

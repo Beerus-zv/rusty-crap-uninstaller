@@ -1,0 +1,12 @@
+Rusty Crap Uninstaller (RCU)
+
+Rust port of Bulk Crap Uninstaller (BCUninstaller) 6.3.
+Original project: https://github.com/Klocman/Bulk-Crap-Uninstaller
+Original copyright: Copyright 2017 Marcin Szeniak and contributors.
+Original license: Apache License, Version 2.0 (see LICENSE).
+
+Rust port editor: Andrés_z.
+Rust port contributors: Rusty Crap Uninstaller contributors.
+
+This repository is an independent Rust port and is not the official
+Bulk Crap Uninstaller project.

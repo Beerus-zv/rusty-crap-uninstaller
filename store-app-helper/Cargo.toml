@@ -1,0 +1,27 @@
+﻿[package]
+name = "rcu-store-app-helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of StoreAppHelper"
+
+[[bin]]
+name = "RcuStoreAppHelper"
+path = "src/main.rs"
+
+[dependencies]
+helper-tools = { path = "../helper-tools" }
+quick-xml.workspace = true
+windows = { workspace = true, features = [
+    "ApplicationModel",
+    "Foundation",
+    "Management_Deployment",
+    "Storage",
+    "Storage_Search",
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+] }
+windows-future = "0.101"

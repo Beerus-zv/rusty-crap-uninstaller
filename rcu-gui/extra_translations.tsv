@@ -1,0 +1,258 @@
+es	Default	Predeterminado
+es	{count} applications	{count} aplicaciones
+es	{count} failed	{count} con error
+es	{count} item(s) selected.	{count} elemento(s) seleccionado(s).
+es	{count} items found	{count} elementos encontrados
+es	{count} running	{count} en ejecución
+es	{count} uninstallers in total	{count} desinstaladores en total
+es	{count} uninstallers selected	{count} desinstaladores seleccionados
+es	Abort	Cancelar
+es	Aborting...	Cancelando...
+es	About BCUninstaller	Acerca de BCUninstaller
+es	Active list	Lista activa
+es	Added applications from {path}	Aplicaciones añadidas desde {path}
+es	All	Todos
+es	All users	Todos los usuarios
+es	Application	Aplicación
+es	Application folders removed	Carpetas de aplicaciones eliminadas
+es	Application renamed	Aplicación renombrada
+es	Applications	Aplicaciones
+es	Auto-kill stuck quiet uninstallers	Cerrar automáticamente desinstaladores silenciosos bloqueados
+es	Automatization kill stuck	Automatización: cerrar bloqueados
+es	Back up	Respaldar
+es	Backed up startup entries to {dir}	Entradas de inicio respaldadas en {dir}
+es	Backup	Copia de seguridad
+es	Backup failed	Error al crear copia de seguridad
+es	Backup folder:	Carpeta de copia de seguridad:
+es	Backup junk	Respaldar restos
+es	Backup selected	Respaldar seleccionados
+es	Backup...	Copia de seguridad...
+es	Bad	Malo
+es	Browser helpers	Ayudantes del navegador
+es	Bulk program uninstaller, ported to Rust with egui.	Desinstalador masivo de programas, portado a Rust con egui.
+es	Cache application info	Almacenar información de aplicaciones en caché
+es	Cache certificates	Almacenar certificados en caché
+es	Chocolatey	Chocolatey
+es	Clear	Limpiar
+es	Clear all local ratings from every application?	¿Borrar todas las valoraciones locales de todas las aplicaciones?
+es	Clear all ratings...	Borrar todas las valoraciones...
+es	Clear pending uploads	Borrar envíos pendientes
+es	Clear ratings	Borrar valoraciones
+es	Clipboard	Portapapeles
+es	Command	Comando
+es	Concurrent uninstalling	Desinstalación simultánea
+es	Copied to clipboard	Copiado al portapapeles
+es	Copy	Copiar
+es	Copy details	Copiar detalles
+es	Copy long string	Copiar cadena larga
+es	Copyright (c) Marcin Szeniak and contributors.	Copyright (c) Marcin Szeniak y colaboradores.
+es	Could not rename the application in the registry	No se pudo renombrar la aplicación en el registro
+es	Custom note	Nota personalizada
+es	Custom program folders	Carpetas de programas personalizadas
+es	Debug mode	Modo de depuración
+es	Delete	Eliminar
+es	Delete all	Eliminar todo
+es	Delete application folder	Eliminar carpeta de la aplicación
+es	Delete application folders	Eliminar carpetas de aplicaciones
+es	Delete registry entries	Eliminar entradas del registro
+es	Details	Detalles
+es	Disable manual uninstaller collision protection	Desactivar la protección contra colisiones del desinstalador manual
+es	Disabled	Deshabilitado
+es	Disk cleanup	Limpieza de disco
+es	DISM	DISM
+es	Edit	Editar
+es	Edit custom note	Editar nota personalizada
+es	Edit custom note...	Editar nota personalizada...
+es	Export applications	Exportar aplicaciones
+es	Export selected to JSON...	Exportar seleccionados a JSON...
+es	Export selected to XML...	Exportar seleccionados a XML...
+es	Exported {count} applications	{count} aplicaciones exportadas
+es	Failed to delete some registry entries	No se pudieron eliminar algunas entradas del registro
+es	Failed to export the selected registry keys	No se pudieron exportar las claves de registro seleccionadas
+es	Failed to load uninstaller list	No se pudo cargar la lista de desinstaladores
+es	Failed to remove {name}	No se pudo eliminar {name}
+es	Failed to save uninstaller list	No se pudo guardar la lista de desinstaladores
+es	Feedback prompt already shown	Aviso de comentarios ya mostrado
+es	File	Archivo
+es	Filter	Filtro
+es	Filter preset	Preajuste de filtro
+es	Folder for startup backups	Carpeta para copias de seguridad de inicio
+es	Folder to store the backed up junk in	Carpeta para almacenar los restos respaldados
+es	Force	Forzar
+es	Found {count} junk items	{count} elementos de restos encontrados
+es	Full information	Información completa
+es	Good	Bueno
+es	Group by this column	Agrupar por esta columna
+es	Issue tracker:	Seguimiento de problemas:
+es	Junk	Restos
+es	Junk scan failed	Error en el escaneo de restos
+es	Kind	Tipo
+es	Leftover removal...	Eliminación de restos...
+es	Legend	Leyenda
+es	Licensed under the Apache License 2.0.	Licenciado bajo la Licencia Apache 2.0.
+es	Limit loud uninstallers to one	Limitar los desinstaladores visibles a uno
+es	List and filters	Lista y filtros
+es	List: {name}	Lista: {name}
+es	Load uninstaller list	Cargar lista de desinstaladores
+es	Loading startup entries...	Cargando entradas de inicio...
+es	Location	Ubicación
+es	Manual uninstall mode: the uninstaller will be launched without automation.	Modo de desinstalación manual: el desinstalador se iniciará sin automatización.
+es	Max concurrent	Máximo simultáneo
+es	Modify failed	Error al modificar
+es	Names	Nombres
+es	Neutral	Neutral
+es	New display name	Nuevo nombre para mostrar
+es	News and feedback	Noticias y comentarios
+es	No	No
+es	No about URL available	No hay URL "acerca de" disponible
+es	No application selected	Ninguna aplicación seleccionada
+es	No applications found	No se encontraron aplicaciones
+es	No applications selected	Ninguna aplicación seleccionada
+es	No applications to display in the treemap	No hay aplicaciones para mostrar en el mapa de árbol
+es	No applications were found in the selected directory	No se encontraron aplicaciones en el directorio seleccionado
+es	No install folders available	No hay carpetas de instalación disponibles
+es	No install location available	No hay ubicación de instalación disponible
+es	No junk items selected	No hay elementos de restos seleccionados
+es	No removable registry entries selected	No hay entradas de registro eliminables seleccionadas
+es	No startup entries selected	No hay entradas de inicio seleccionadas
+es	No uninstaller file available	No hay archivo de desinstalador disponible
+es	No uninstaller location available	No hay ubicación de desinstalador disponible
+es	Nothing selected	Nada seleccionado
+es	Nothing to back up	Nada que respaldar
+es	Nothing to copy	Nada que copiar
+es	Nothing to export	Nada que exportar
+es	Oculus Store	Oculus Store
+es	OK	Aceptar
+es	Online search	Búsqueda en línea
+es	Open	Abrir
+es	Open about page	Abrir página "acerca de"
+es	Open console in data folder	Abrir consola en la carpeta de datos
+es	Open file location	Abrir ubicación del archivo
+es	Open issue tracker	Abrir seguimiento de problemas
+es	Open location	Abrir ubicación
+es	Open project website	Abrir sitio web del proyecto
+es	Open settings	Abrir configuración
+es	Open uninstaller file	Abrir archivo del desinstalador
+es	Opened online search results	Resultados de búsqueda en línea abiertos
+es	Paste	Pegar
+es	Path	Ruta
+es	Path to .bcul uninstaller list	Ruta al archivo .bcul de lista de desinstaladores
+es	Path to .json file	Ruta al archivo .json
+es	Path to .reg file	Ruta al archivo .reg
+es	Path to .xml file	Ruta al archivo .xml
+es	Path to a folder containing applications	Ruta a una carpeta que contiene aplicaciones
+es	Pause	Pausar
+es	Post-uninstall commands	Comandos posteriores a la desinstalación
+es	One command per line	Un comando por línea
+es	Pre-uninstall commands	Comandos previos a la desinstalación
+es	Prevent shutdown during uninstall	Impedir el apagado durante la desinstalación
+es	Product codes	Códigos de producto
+es	Program files leftovers	Restos en Archivos de programa
+es	Program files leftovers...	Restos en Archivos de programa...
+es	Project website:	Sitio web del proyecto:
+es	Properties - {name}	Propiedades - {name}
+es	Protected applications	Aplicaciones protegidas
+es	Quiet automatization	Automatización silenciosa
+es	Quiet uninstall selected ({count})	Desinstalar silenciosamente seleccionados ({count})
+es	Quiet uninstall will be attempted for every application.	Se intentará la desinstalación silenciosa para cada aplicación.
+es	Rate selected applications	Valorar aplicaciones seleccionadas
+es	Rated {count} application(s)	{count} aplicaciones valoradas
+es	Rating	Valoración
+es	Rating cache saved	Caché de valoraciones guardada
+es	Rating manager is unavailable	El gestor de valoraciones no está disponible
+es	Ratings cleared	Valoraciones borradas
+es	Refresh	Actualizar
+es	Refresh application list	Actualizar lista de aplicaciones
+es	Refresh failed	Error al actualizar
+es	Refreshing...	Actualizando...
+es	Registry backup saved	Copia de seguridad del registro guardada
+es	Registry keys	Claves del registro
+es	Remove	Quitar
+es	Remove all	Quitar todo
+es	Remove all junk	Quitar todos los restos
+es	Remove every item found by the junk scanner?	¿Quitar todos los elementos encontrados por el escáner de restos?
+es	Remove junk	Quitar restos
+es	Remove selected	Quitar seleccionados
+es	Removed {count} junk item(s)	{count} elementos de restos eliminados
+es	Rename	Renombrar
+es	Rename application	Renombrar aplicación
+es	Rename failed	Error al renombrar
+es	Rescan	Volver a escanear
+es	Restart as administrator	Reiniciar como administrador
+es	Resume	Reanudar
+es	Run uninstaller failed	Error al ejecutar el desinstalador
+es	Running MSI uninstall	Ejecutando desinstalación MSI
+es	Save	Guardar
+es	Save uninstaller list	Guardar lista de desinstaladores
+es	Save uninstaller list...	Guardar lista de desinstaladores...
+es	Scan a directory...	Escanear un directorio...
+es	Scan cancelled	Escaneo cancelado
+es	Scan directory	Escanear directorio
+es	Scanning starts automatically. Press F5 to refresh the list at any time.	El escaneo comienza automáticamente. Pulsa F5 para actualizar la lista en cualquier momento.
+es	Scheduled tasks	Tareas programadas
+es	Scoop	Scoop
+es	Select an entry to see its details.	Selecciona una entrada para ver sus detalles.
+es	Select an item to see its details.	Selecciona un elemento para ver sus detalles.
+es	Select good and better	Seleccionar buenos y mejores
+es	Selected: {value}	Seleccionado: {value}
+es	Selection	Selección
+es	Selection is highlighted in blue	La selección se resalta en azul
+es	Send to junk scanner	Enviar al escáner de restos
+es	Services	Servicios
+es	Show settings button	Mostrar botón de configuración
+es	Show status bar	Mostrar barra de estado
+es	Show toolbar	Mostrar barra de herramientas
+es	Show treemap	Mostrar mapa de árbol
+es	Show:	Mostrar:
+es	Silent	Silencioso
+es	Simulate	Simular
+es	Simulate junk removal	Simular eliminación de restos
+es	Simulate uninstalls	Simular desinstalaciones
+es	Simulation mode is enabled - nothing will be removed.	El modo de simulación está activado: no se eliminará nada.
+es	Skip all waiting	Saltar todas las esperas
+es	Some junk items could not be processed	Algunos elementos de restos no se pudieron procesar
+es	Sort ascending	Orden ascendente
+es	Sort column	Columna de orden
+es	Sort descending	Orden descendente
+es	Sort order	Orden de clasificación
+es	Source	Origen
+es	Started disk cleanup	Limpieza de disco iniciada
+es	Started DISM	DISM iniciado
+es	Startup entries	Entradas de inicio
+es	Startup entries removed	Entradas de inicio eliminadas
+es	Startup manager	Gestor de inicio
+es	Steam	Steam
+es	There are no applications that can be uninstalled	No hay aplicaciones que se puedan desinstalar
+es	This looks like the first time you are running BCUninstaller.	Parece que es la primera vez que ejecutas BCUninstaller.
+es	Treemap	Mapa de árbol
+es	Uninstall {count} selected application(s)?	¿Desinstalar {count} aplicación(es) seleccionada(s)?
+es	Uninstall application	Desinstalar aplicación
+es	Uninstall selected ({count})	Desinstalar seleccionados ({count})
+es	Uninstall strings	Cadenas de desinstalación
+es	Uninstaller list saved	Lista de desinstaladores guardada
+es	Uninstalling applications	Desinstalando aplicaciones
+es	Unload list	Descargar lista
+es	Use helper daemon	Usar proceso auxiliar
+es	Use system theme	Usar tema del sistema
+es	User id	Id. de usuario
+es	Yes	Sí
+es	Some of the selected applications are protected and will not be uninstalled:\n{list}	Algunas aplicaciones seleccionadas están protegidas y no se desinstalarán:\n{list}
+es	Some selected applications are protected and will be skipped:\n{list}	Algunas aplicaciones seleccionadas están protegidas y se omitirán:\n{list}
+es	Delete the registry entries of {count} selected application(s)? They will be rediscovered on the next scan if the uninstaller still exists.	¿Eliminar las entradas del registro de {count} aplicación(es) seleccionada(s)? Se volverán a detectar en el próximo escaneo si el desinstalador aún existe.
+es	Back up {count} selected junk item(s) to a folder instead of deleting them?	¿Respaldar {count} elemento(s) de restos seleccionado(s) en una carpeta en lugar de eliminarlos?
+es	Simulation mode is enabled. Simulate removing {count} selected junk item(s)?	El modo de simulación está activado. ¿Simular la eliminación de {count} elemento(s) de restos seleccionado(s)?
+es	Permanently remove {count} selected junk item(s)? This cannot be undone.	¿Eliminar permanentemente {count} elemento(s) de restos seleccionado(s)? Esto no se puede deshacer.
+es	Backed up {count} junk item(s) to {path}	Se respaldaron {count} elemento(s) de restos en {path}
+es	Delete the install folders of {count} application(s)? This removes the files on disk.	¿Eliminar las carpetas de instalación de {count} aplicación(es)? Esto elimina los archivos del disco.
+es	Theme	Tema
+es	Dark	Oscuro
+es	Light	Claro
+es	System	Sistema
+es	Dark mode	Modo oscuro
+es	Switch to dark mode	Cambiar a modo oscuro
+es	Switch to light mode	Cambiar a modo claro
+es	Columns	Columnas
+es	Show all columns	Mostrar todas las columnas
+es	About Rusty Crap Uninstaller	Acerca de Rusty Crap Uninstaller
+es	Welcome to Rusty Crap Uninstaller	Bienvenido a Rusty Crap Uninstaller
+es	This looks like the first time you are running Rusty Crap Uninstaller.	Parece que es la primera vez que ejecutas Rusty Crap Uninstaller.

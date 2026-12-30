@@ -1,0 +1,48 @@
+﻿[package]
+name = "kloc-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of KlocTools non-UI helpers (tools, extensions, IO, native)"
+
+[dependencies]
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Registry",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+    "Win32_System_SystemInformation",
+    "Win32_Storage_FileSystem",
+    "Win32_Security",
+    "Win32_Security_Cryptography",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Com",
+    "Win32_System_Environment",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemServices",
+    "Win32_System_IO",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Power",
+    "Win32_System_Shutdown",
+    "Win32_System_Console",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Security_Authorization",
+    "Win32_System_Wmi",
+    "Win32_System_Variant",
+    "Win32_System_Ole",
+    "Win32_Globalization",
+    "Win32_System_ApplicationInstallationAndServicing",
+    "Win32_System_Restore",
+] }
+winreg.workspace = true
+flate2 = "1"
+brotli = "7"
+regex.workspace = true
+encoding_rs.workspace = true
+unicode-normalization = "0.1"
+thiserror.workspace = true
+quick-xml.workspace = true
+serde = { workspace = true, features = ["derive"] }

@@ -1,0 +1,13 @@
+﻿[package]
+name = "helper-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of HelperTools shared by all executables (console output, logging, Win32 results)"
+
+[dependencies]
+windows = { workspace = true, features = [
+    "Win32_System_Console",
+    "Win32_System_Diagnostics_Debug",
+] }
+regex.workspace = true

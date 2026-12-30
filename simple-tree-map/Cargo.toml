@@ -1,0 +1,8 @@
+﻿[package]
+name = "simple-tree-map"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of SimpleTreeMap treemap math"
+
+[dependencies]

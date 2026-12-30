@@ -1,0 +1,12 @@
+﻿[package]
+name = "rcu-universal-uninstaller"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of UniversalUninstaller"
+
+[[bin]]
+name = "RcuUniversalUninstaller"
+path = "src/main.rs"
+
+[dependencies]

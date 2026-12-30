@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "kloc-tools",
+    "simple-tree-map",
+    "helper-tools",
+    "net-setting-binder",
+    "portable-settings-provider",
+    "tracking",
+    "steam-helper",
+    "store-app-helper",
+    "oculus-helper",
+    "script-helper",
+    "winupdate-helper",
+    "automatizer",
+    "universal-uninstaller",
+    "nbug",
+    "app-model",
+    "engine",
+    "rcu-functions",
+    "rcu-gui",
+]
+
+[workspace.package]
+version = "6.3.0"
+edition = "2024"
+authors = ["Andrés_z"]
+license = "Apache-2.0"
+
+[workspace.dependencies]
+windows = "0.101"
+windows-core = "0.101"
+winreg = "0.56"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+quick-xml = "0.43"
+regex = "1"
+regex-lite = "0.1"
+thiserror = "2"
+anyhow = "1"
+eframe = "0.38"
+egui = "0.38"
+egui_extras = "0.38"
+encoding_rs = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

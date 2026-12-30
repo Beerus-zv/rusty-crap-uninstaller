@@ -1,0 +1,21 @@
+[package]
+name = "rcu-console"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Console front end for Rusty Crap Uninstaller (port of BCU-console)"
+
+[[bin]]
+name = "rcu-console"
+path = "src/main.rs"
+
+[dependencies]
+engine = { path = "../engine" }
+app-model = { path = "../app-model" }
+kloc-tools = { path = "../kloc-tools" }
+windows = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+] }
+
+[workspace]

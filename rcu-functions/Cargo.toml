@@ -1,0 +1,20 @@
+[package]
+name = "rcu-functions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Port of BulkCrapUninstaller/Functions (ratings, application list, tools, properties)"
+
+[dependencies]
+app-model = { path = "../app-model" }
+engine = { path = "../engine" }
+kloc-tools = { path = "../kloc-tools" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+quick-xml = { workspace = true }
+winreg = { workspace = true }
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Networking_WinHttp",
+    "Win32_Storage_FileSystem",
+] }
